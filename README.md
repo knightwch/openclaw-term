@@ -93,7 +93,7 @@ http://localhost:8080/#token=<token>
 pip install pyinstaller
 
 # 打包
-pyinstaller --onefile --windowed --name="OpenClaw Client" --icon=icon.ico main.py
+pyinstaller --onefile --windowed --name="OpenClaw Client" --icon=lobster_icon.ico main.py
 
 # exe 文件在 dist/ 目录下
 ```
