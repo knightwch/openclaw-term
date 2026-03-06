@@ -1,0 +1,6 @@
+{
+    "servers": [],
+    "default_local_port": 8080,
+    "default_server_port": 18789,
+    "save_config": false
+}
